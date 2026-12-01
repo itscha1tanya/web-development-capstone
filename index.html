@@ -1,0 +1,650 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Design Solutions | Gurgaon Real Estate</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#" class="logo">Design <span>Solutions.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Get in Touch</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">YOUR GURGAON PROPERTY PARTNER</p>
+
+                <h1>Find a place<br>to call <span>home.</span></h1>
+
+                <p class="hero-text">
+                    Discover beautiful apartments, luxury villas,
+                    residential plots and commercial spaces
+                    across Gurgaon.
+                </p>
+
+                <a href="#properties" class="main-button">
+                    Explore Properties →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <div class="search-tabs">
+
+                    <button class="tab active" data-purpose="Buy">
+                        Buy
+                    </button>
+
+                    <button class="tab" data-purpose="Rent">
+                        Rent
+                    </button>
+
+                </div>
+
+                <div class="search-fields">
+
+                    <div class="field">
+
+                        <label for="location">Location</label>
+
+                        <select id="location">
+                            <option value="">All Gurgaon</option>
+                            <option value="Sector 85">Sector 85</option>
+                            <option value="Sector 86">Sector 86</option>
+                            <option value="Sector 82">Sector 82</option>
+                            <option value="Sector 83">Sector 83</option>
+                            <option value="Sector 90">Sector 90</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="type">Property Type</label>
+
+                        <select id="type">
+                            <option value="">All Types</option>
+                            <option value="Apartment">Apartment / Flat</option>
+                            <option value="Villa">Villa</option>
+                            <option value="Plot">Plot / Land</option>
+                            <option value="Commercial">Commercial</option>
+                            <option value="Independent Floor">Independent Floor</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="field">
+
+                        <label for="budget">Maximum Budget</label>
+
+                        <select id="budget">
+                            <option value="">Any Budget</option>
+                            <option value="5000000">50 Lakhs</option>
+                            <option value="10000000">1 Crore</option>
+                            <option value="20000000">2 Crore</option>
+                            <option value="50000000">5 Crore</option>
+                        </select>
+
+                    </div>
+
+
+                    <button class="search-button" id="searchButton">
+                        Search
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROPERTY LISTINGS -->
+        <section class="properties section-padding" id="properties">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">FIND YOUR PERFECT SPACE</p>
+                    <h2>Explore Properties</h2>
+                </div>
+
+                <p class="section-description">
+                    Beautiful spaces. Better beginnings.
+                </p>
+
+            </div>
+
+
+            <div class="property-grid" id="propertyGrid">
+
+
+                <!-- GODREJ AIR -->
+                <article class="property-card"
+                    data-purpose="Buy"
+                    data-location="Sector 85"
+                    data-type="Apartment"
+                    data-price="18300000">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+                            alt="Modern luxury apartment">
+
+                        <span class="property-tag">For Sale</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 85, Gurgaon</p>
+
+                        <h3>Godrej Air</h3>
+
+                        <p class="property-details">
+                            1, 2, 3 & 4 BHK Apartments
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>Price on Request</h4>
+                            <span>Apartment</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SS THE LEAF -->
+                <article class="property-card"
+                    data-purpose="Buy"
+                    data-location="Sector 85"
+                    data-type="Apartment"
+                    data-price="0">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
+                            alt="Elegant residential apartment">
+
+                        <span class="property-tag">For Sale</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 85, Gurgaon</p>
+
+                        <h3>SS The Leaf</h3>
+
+                        <p class="property-details">
+                            2, 3, 4 & 5 BHK Apartments
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>Price on Request</h4>
+                            <span>Apartment</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PYRAMID HEIGHTS -->
+                <article class="property-card"
+                    data-purpose="Buy"
+                    data-location="Sector 85"
+                    data-type="Apartment"
+                    data-price="0">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+                            alt="Beautiful apartment interior">
+
+                        <span class="property-tag">For Sale</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 85, Gurgaon</p>
+
+                        <h3>Pyramid Heights</h3>
+
+                        <p class="property-details">
+                            Residential Apartments
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>Price on Request</h4>
+                            <span>Apartment</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SS LINDEN IV -->
+                <article class="property-card"
+                    data-purpose="Buy"
+                    data-location="Sector 85"
+                    data-type="Plot"
+                    data-price="0">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900"
+                            alt="Open residential land">
+
+                        <span class="property-tag">For Sale</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 85, Gurgaon</p>
+
+                        <h3>SS Linden-IV</h3>
+
+                        <p class="property-details">
+                            Residential Plots
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>Price on Request</h4>
+                            <span>Plot</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HERO THE ARK -->
+                <article class="property-card"
+                    data-purpose="Buy"
+                    data-location="Sector 85"
+                    data-type="Plot"
+                    data-price="0">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=900"
+                            alt="Residential plot and greenery">
+
+                        <span class="property-tag">For Sale</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 85, Gurgaon</p>
+
+                        <h3>Hero The Ark</h3>
+
+                        <p class="property-details">
+                            Residential Plots
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>Price on Request</h4>
+                            <span>Plot</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TREHAN IRIS BROADWAY -->
+                <article class="property-card"
+                    data-purpose="Buy"
+                    data-location="Sector 85"
+                    data-type="Commercial"
+                    data-price="0">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+                            alt="Modern commercial office">
+
+                        <span class="property-tag">For Sale</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 85–86, Gurgaon</p>
+
+                        <h3>Trehan Iris Broadway</h3>
+
+                        <p class="property-details">
+                            Retail Shops & Commercial Spaces
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>Price on Request</h4>
+                            <span>Commercial</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SAMPLE RENTAL APARTMENT -->
+                <article class="property-card"
+                    data-purpose="Rent"
+                    data-location="Sector 85"
+                    data-type="Apartment"
+                    data-price="35000">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+                            alt="Furnished apartment living room">
+
+                        <span class="property-tag rent-tag">For Rent</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 85, Gurgaon</p>
+
+                        <h3>Furnished 2 BHK Apartment</h3>
+
+                        <p class="property-details">
+                            2 BHK · 2 Bathrooms · 1,200 sq. ft.
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>₹35,000/mo</h4>
+                            <span>Apartment</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SAMPLE RENTAL VILLA -->
+                <article class="property-card"
+                    data-purpose="Rent"
+                    data-location="Sector 86"
+                    data-type="Villa"
+                    data-price="85000">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+                            alt="Luxury villa">
+
+                        <span class="property-tag rent-tag">For Rent</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 86, Gurgaon</p>
+
+                        <h3>Luxury Independent Villa</h3>
+
+                        <p class="property-details">
+                            4 BHK · Garden · Parking
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>₹85,000/mo</h4>
+                            <span>Villa</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SAMPLE RENTAL COMMERCIAL SPACE -->
+                <article class="property-card"
+                    data-purpose="Rent"
+                    data-location="Sector 90"
+                    data-type="Commercial"
+                    data-price="60000">
+
+                    <div class="property-image">
+
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+                            alt="Commercial office space">
+
+                        <span class="property-tag rent-tag">For Rent</span>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <p class="property-location">📍 Sector 90, Gurgaon</p>
+
+                        <h3>Modern Office Space</h3>
+
+                        <p class="property-details">
+                            850 sq. ft. · Commercial Space
+                        </p>
+
+                        <div class="property-bottom">
+                            <h4>₹60,000/mo</h4>
+                            <span>Commercial</span>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            Enquire Now →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <p class="no-results" id="noResults">
+                No properties match your search. Try changing your filters.
+            </p>
+
+            <p class="listing-note">
+                Project names are provided for demonstration.
+                Rental properties, prices and availability are illustrative
+                and must be verified before any transaction.
+            </p>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section section-padding" id="about">
+
+            <div class="about-content">
+
+                <p class="eyebrow">MORE THAN JUST REAL ESTATE</p>
+
+                <h2>Finding the right space should feel effortless.</h2>
+
+                <p>
+                    At Design Solutions, we believe every property has a story.
+
+                    Whether you are buying your first home, renting an apartment,
+                    investing in land or searching for commercial space,
+                    we help you explore possibilities across Gurgaon.
+                </p>
+
+                <a href="#contact" class="main-button">
+                    Let's Connect →
+                </a>
+
+            </div>
+
+
+            <div class="about-image">
+
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900"
+                    alt="Beautiful modern home">
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section section-padding" id="contact">
+
+            <div class="contact-heading">
+
+                <p class="eyebrow">LET'S FIND YOUR PLACE</p>
+
+                <h2>Tell us what you're looking for.</h2>
+
+                <p>
+                    Share your details and property requirements.
+                    Our team can get in touch with you.
+                </p>
+
+            </div>
+
+
+            <form class="contact-form" id="contactForm">
+
+                <div class="form-row">
+
+                    <div>
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div>
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone"
+                            placeholder="10-digit mobile number"
+                            pattern="[0-9]{10}" required>
+                    </div>
+
+                </div>
+
+
+                <div>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                        placeholder="Enter your email" required>
+                </div>
+
+
+                <div>
+                    <label for="message">Your Requirement</label>
+                    <textarea id="message" rows="4"
+                        placeholder="Tell us about the property you need..."
+                        required></textarea>
+                </div>
+
+
+                <button type="submit" class="search-button">
+                    Submit Enquiry →
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="#" class="logo">Design <span>Solutions.</span></a>
+
+        <p>Your Property. Your Place. Your Future.</p>
+
+        <p class="copyright">
+            © 2026 Design Solutions. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
